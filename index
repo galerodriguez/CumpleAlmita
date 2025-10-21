@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Invitación - Spa de Alma</title>
+  <style>
+    :root{
+      --bg:#FFF7FB; --card:#FFFFFF; --accent:#EEC6F0; --muted:#7A6B7A; --gold:#E8C07A;
+      --radius:18px; --pad:18px; font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+    body{margin:0; background:linear-gradient(180deg,var(--bg),#FFF); display:flex; align-items:center; justify-content:center; min-height:100vh;}
+    .wrap{width:100%; max-width:760px; padding:28px}
+    .card{background:var(--card); border-radius:var(--radius); box-shadow:0 10px 30px rgba(120,100,130,0.08); padding:var(--pad);}
+    header{display:flex; gap:16px; align-items:center}
+    .logo{width:86px; height:86px; border-radius:14px; background:linear-gradient(135deg,var(--accent),#C5EAF5); display:flex; align-items:center; justify-content:center; font-weight:700; color:#fff; font-size:20px}
+    h1{margin:0; font-size:22px; color:#3C2A3C}
+    p.lead{margin:8px 0 18px; color:var(--muted)}
+    .grid{display:grid; grid-template-columns:1fr 220px; gap:18px}
+    .info{background:linear-gradient(180deg,#fff,#FFF9FD); padding:14px; border-radius:12px}
+    .field{font-size:14px; color:#554; margin-bottom:8px}
+    .value{font-weight:700; color:#3C2A3C}
+    .rsvp{display:flex; flex-direction:column; gap:10px; align-items:center}
+    .btn{display:inline-block; padding:12px 16px; border-radius:12px; text-decoration:none; font-weight:700; box-shadow:0 6px 18px rgba(120,80,140,0.12)}
+    .btn-wa{background:linear-gradient(90deg,#A7F3D0,#6EE7B7); color:#064E3B}
+    .btn-edit{background:linear-gradient(90deg,#FFE7A7,#FFD07A); color:#4B2C00}
+    .qr{background:#fff; padding:8px; border-radius:10px}
+    footer{margin-top:14px; font-size:13px; color:var(--muted)}
+    @media (max-width:700px){.grid{grid-template-columns:1fr} .logo{width:72px;height:72px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <header>
+        <div class="logo">Spa<br>Mini</div>
+        <div>
+          <h1>Te invitamos al <span style="color:var(--gold)">Mini Spa &amp; Glam</span> de <span style="color:#9B59B6">Alma Rodríguez</span></h1>
+          <p class="lead">Sábado 25 de Octubre •  ¡Una tarde de mimos, brillo y risas! Traé ganas de pasarla bien. 🎀</p>
+        </div>
+      </header>
+
+      <div class="grid" style="margin-top:16px">
+        <div>
+          <div class="info">
+            <div class="field">Fecha</div>
+            <div class="value">Sábado 25 de Octubre</div>
+            <div class="field" style="margin-top:10px">Hora</div>
+            <div class="value">16:00 Hs</div>
+            <div class="field" style="margin-top:10px">Lugar</div>
+            <div class="value">Bartolomé de las Casas 120, entre Albarracín y Albarellos</div>
+
+            <div style="margin-top:12px; font-size:14px; color:var(--muted)">Incluye: manicure, mascarilla facial, taller de perfumes y desfile final. Recomendado para niñas de 8-10 años.</div>
+          </div>
+        </div>
+
+        <aside class="rsvp">
+          <a class="btn btn-wa" href="https://wa.me/541124572552?text=Hola!%20Soy%20[Nombre%20del%20acompanante].%20Confirmo%20asistencia%20al%20spa%20de%20Alma%20Rodr%C3%ADguez%20el%2025%20de%20octubre%20a%20las%2016:00%20hs." target="_blank" rel="noopener">Confirmar por WhatsApp</a>
+
+          <div class="qr">
+            <img alt="QR para confirmar por WhatsApp" src="https://chart.googleapis.com/chart?chs=300x300&cht=qr&chl=https%3A%2F%2Fwa.me%2F541124572552%3Ftext%3DHola!%2520Soy%2520%255BNombre%2520del%2520acompanante%255D.%2520Confirmo%2520asistencia%2520al%2520spa%2520de%2520Alma%2520Rodr%C3%ADguez%2520el%252025%2520de%2520octubre%2520a%2520las%252016%253A00%2520hs." style="width:100%; max-width:220px; display:block">
+          </div>
+
+          <div style="font-size:13px; color:var(--muted); text-align:center; margin-top:6px">O escaneá el QR y confirmá por WhatsApp</div>
+        </aside>
+      </div>
+
+      <footer>
+        <strong>Alma Rodríguez</strong> te espera para una tarde llena de mimos. <br>
+        ¡No faltes! 🌸
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
